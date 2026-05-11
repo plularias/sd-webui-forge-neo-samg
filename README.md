@@ -1,6 +1,6 @@
 # sd-webui-forge-neo-samg
 
-SAMG ([Spatial Adaptive Multi Guidance](https://arxiv.org/abs/2604.26503)) extension for SD WebUI Forge Neo. This repository provides an unofficial implementation of spatially adaptive guidance and is currently optimized for the anima model series (tested on anima p3).
+SAMG ([Spatial Adaptive Multi Guidance](https://arxiv.org/abs/2604.26503})) extension for SD WebUI Forge Neo. This extension is the unofficial implementation of spatial guidance optimization to improve generation quality. And it is specifically optimized for the anima model series (currently support anima p3).
 
 ## Installation
 
@@ -43,15 +43,23 @@ The following tests were conducted using `anima-preview3-base.safetensors` at 83
 
 #### ω_min Scan (Fixed ω_max=5.0)
 
-| Base（SAMG off） | `ω_min=0.5` | `ω_min=1.0` | `ω_min=1.5` | `ω_min=2.0` |
-| --- | --- | --- | --- | --- |
-| ![](assets/readme/studio-portrait/base.png) | ![](assets/readme/studio-portrait/min-0.5.png) | ![](assets/readme/studio-portrait/min-1.0.png) | ![](assets/readme/studio-portrait/min-1.5.png) | ![](assets/readme/studio-portrait/min-2.0.png) |
+| Setting | Preview |
+| --- | --- |
+| Base（SAMG off） | ![](assets/readme/studio-portrait/base.png) |
+| `ω_min=0.5` | ![](assets/readme/studio-portrait/min-0.5.png) |
+| `ω_min=1.0` | ![](assets/readme/studio-portrait/min-1.0.png) |
+| `ω_min=1.5` | ![](assets/readme/studio-portrait/min-1.5.png) |
+| `ω_min=2.0` | ![](assets/readme/studio-portrait/min-2.0.png) |
 
 ### ω_max Scan (Fixed ω\_min=1.5)
 
-| Base（SAMG off） | `ω_max=4.0` | `ω_max=5.0` | `ω_max=6.0` | `ω_max=7.0` |
-| --- | --- | --- | --- | --- |
-| ![](assets/readme/studio-portrait/base.png) | ![](assets/readme/studio-portrait/max-4.0.png) | ![](assets/readme/studio-portrait/max-5.0.png) | ![](assets/readme/studio-portrait/max-6.0.png) | ![](assets/readme/studio-portrait/max-7.0.png) |
+| Setting | Preview |
+| --- | --- |
+| Base（SAMG off） | ![](assets/readme/studio-portrait/base.png) |
+| `ω_max=4.0` | ![](assets/readme/studio-portrait/max-4.0.png) |
+| `ω_max=5.0` | ![](assets/readme/studio-portrait/max-5.0.png) |
+| `ω_max=6.0` | ![](assets/readme/studio-portrait/max-6.0.png) |
+| `ω_max=7.0` | ![](assets/readme/studio-portrait/max-7.0.png) |
 
 
 
@@ -61,20 +69,28 @@ The following tests were conducted using `anima-preview3-base.safetensors` at 83
 
 #### ω_min Scan (Fixed ω_max=5.0)
 
-| Base（SAMG off） | `ω_min=0.5` | `ω_min=1.0` | `ω_min=1.5` | `ω_min=2.0` |
-| --- | --- | --- | --- | --- |
-| ![](assets/readme/rooftop-performance/base.png) | ![](assets/readme/rooftop-performance/min-0.5.png) | ![](assets/readme/rooftop-performance/min-1.0.png) | ![](assets/readme/rooftop-performance/min-1.5.png) | ![](assets/readme/rooftop-performance/min-2.0.png) |
+| Setting | Preview |
+| --- | --- |
+| Base（SAMG off） | ![](assets/readme/rooftop-performance/base.png) |
+| `ω_min=0.5` | ![](assets/readme/rooftop-performance/min-0.5.png) |
+| `ω_min=1.0` | ![](assets/readme/rooftop-performance/min-1.0.png) |
+| `ω_min=1.5` | ![](assets/readme/rooftop-performance/min-1.5.png) |
+| `ω_min=2.0` | ![](assets/readme/rooftop-performance/min-2.0.png) |
 
 ### ω_max Scan (Fixed ω_min=1.5)
 
-| Base（SAMG off） | `ω_max=4.0` | `ω_max=5.0` | `ω_max=6.0` | `ω_max=7.0` |
-| --- | --- | --- | --- | --- |
-| ![](assets/readme/rooftop-performance/base.png) | ![](assets/readme/rooftop-performance/max-4.0.png) | ![](assets/readme/rooftop-performance/max-5.0.png) | ![](assets/readme/rooftop-performance/max-6.0.png) | ![](assets/readme/rooftop-performance/max-7.0.png) |
+| Setting | Preview |
+| --- | --- |
+| Base（SAMG off） | ![](assets/readme/rooftop-performance/base.png) |
+| `ω_max=4.0` | ![](assets/readme/rooftop-performance/max-4.0.png) |
+| `ω_max=5.0` | ![](assets/readme/rooftop-performance/max-5.0.png) |
+| `ω_max=6.0` | ![](assets/readme/rooftop-performance/max-6.0.png) |
+| `ω_max=7.0` | ![](assets/readme/rooftop-performance/max-7.0.png) |
 
 
 ## Limitations
 
-- This extension is currently validated primarily on the anima base model.
+- This extension is currently validated primarily on the anima base model .
 - It could be theoretically applied to SD 1.5, SDXL, Mugen, Flux.1, Flux Kontext, Flux.2-Klein, Chroma1-HD, Lumina-Image 2.0, Z-Image / Z-Image-Turbo, and ERNIE-Image, but these models have not been tested in this repository.
 - Recommended values (ω_min=1.5, ω_max=5.0) serve as a stable starting point but may vary depending on specific prompts and seeds.
 
